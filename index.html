@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hamza Çekirdek's research portfolio: multi-agent LLM systems, empirical evaluation, NLP, and research software.">
+  <title>Hamza Çekirdek | Research Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#profile">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="nameplate" href="#profile">Hamza Çekirdek</a>
+      <nav aria-label="Portfolio sections">
+        <a href="#profile">Profile</a>
+        <a href="#motivation">Motivation</a>
+        <a href="#technical">Technical skills</a>
+        <a href="#experience">Experience &amp; fit</a>
+        <a href="#work">Selected work</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section id="profile" class="profile" aria-labelledby="profile-title">
+      <div class="profile-main">
+        <p class="eyebrow">Research portfolio · TU Delft PhD application</p>
+        <h1 id="profile-title">Hamza Çekirdek</h1>
+        <p class="role">Research Assistant · Computer Engineering</p>
+        <p class="lede">Multi-agent LLM systems, empirical machine learning, and resource-aware evaluation of AI systems.</p>
+        <p class="affiliation">İzmir University of Economics, Türkiye</p>
+        <div class="links"><a href="https://github.com/hmzckd">GitHub <span aria-hidden="true">↗</span></a><a href="https://linkedin.com/in/hmzckd">LinkedIn <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="profile-details">
+        <h2>Profile</h2>
+        <dl>
+          <dt>Master's degree</dt>
+          <dd>M.Sc. in Computer Engineering, İzmir University of Economics. GPA 3.50/4.00; expected at the end of the Fall 2026 semester, not yet conferred.</dd>
+          <dt>Master's thesis</dt>
+          <dd class="thesis">Routing Questions Across Model Sizes: Cost-Matched Baselines and Group-Level Safety on Fresh Questions</dd>
+          <dt>Bachelor's degree</dt>
+          <dd>B.Sc. in Software Engineering, İzmir University of Economics, 2024.</dd>
+          <dt>Earliest possible start</dt>
+          <dd>As early as possible, subject to degree completion and visa/relocation arrangements.</dd>
+        </dl>
+      </div>
+    </section>
+    <section id="motivation" aria-labelledby="motivation-title">
+      <div class="section-head"><h2 id="motivation-title">Motivation</h2><p class="subheading">Multi-Agent Systems for Human-Building Coordination</p></div>
+      <div class="prose">
+        <p>I study how model selection, reasoning and coordination affect the reliability and efficiency of LLM systems. My thesis evaluates when more computation or coordination improves outcomes and when it introduces unnecessary costs or new failure modes.</p>
+        <p>I want to extend this research to agents that coordinate with people and building systems. In a building, occupancy, comfort, energy consumption and individual preferences may conflict, making transparent, evidence-based coordination particularly important. I am interested in how agents can communicate uncertainty, justify proposals, and adapt decisions to incomplete information and competing objectives.</p>
+        <p>My goal is to combine rigorous comparative experiments and reproducible software with human-centered evaluation. I bring experience in machine learning, NLP, multi-agent reasoning and urban-data analysis, and I am motivated to develop the building-domain and simulation expertise this research requires.</p>
+      </div>
+    </section>
+    <section id="technical" aria-labelledby="technical-title">
+      <div class="section-head"><h2 id="technical-title">Technical skills</h2><p class="subheading">Methods, implementation and evidence</p></div>
+      <div class="table-wrap" role="region" aria-label="Technical skills table" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Language / framework / tool</th><th scope="col">Past project</th><th scope="col">Evidence</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Python · PyTorch · Hugging Face Transformers</th><td>Embedding-based routing, reasoning experiments and held-out evaluation of LLM policies.</td><td>M.Sc. thesis (in progress; manuscript and code not public).</td></tr>
+          <tr><th scope="row">Python · FastAPI · pgvector</th><td>Footnote: grounded question answering, hybrid retrieval, reranking, citation checks and uncertainty-aware abstention.</td><td><a href="https://github.com/hmzckd/footnote">Repository ↗</a><br><a href="https://github.com/hmzckd/footnote/blob/main/docs/eval.md">Evaluation ↗</a></td></tr>
+          <tr><th scope="row">vLLM · Ollama · Redis</th><td>Switchyard: inference gateway, model fallback, caching, budget enforcement, cost and latency tracking.</td><td><a href="https://github.com/hmzckd/switchyard">Repository ↗</a><br><a href="https://github.com/hmzckd/switchyard/blob/main/docs/load-test.md">Benchmarks ↗</a></td></tr>
+          <tr><th scope="row">Python · scikit-learn · pandas</th><td>Regression and clustering of İzmir traffic data to analyze congestion and busy periods.</td><td><a href="https://doi.org/10.1109/ASYU62119.2024.10757054">IEEE paper ↗</a></td></tr>
+          <tr><th scope="row">Python · NLP · PyABSA</th><td>Aspect-based sentiment annotation and analysis, including political-statement processing in a TÜBİTAK research project.</td><td><a href="https://doi.org/10.1007/978-3-031-88999-8_5">Springer chapter ↗</a></td></tr>
+          <tr><th scope="row">.NET · xUnit · k6 · Docker · GitHub Actions</th><td>TwinCourse: comparative architecture experiments, contract testing, performance measurement and failure-recovery scenarios.</td><td><a href="https://github.com/hmzckd/twincourse">Repository ↗</a><br><a href="https://github.com/hmzckd/twincourse/blob/main/docs/COMPARISON.md">Comparison ↗</a></td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+    <section id="experience" aria-labelledby="experience-title">
+      <div class="section-head"><h2 id="experience-title">Experience and fit</h2><p class="subheading">Prior contributions and areas for development</p></div>
+      <div class="table-wrap" role="region" aria-label="Experience and fit table" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Requirement / research activity</th><th scope="col">Experience and individual contribution</th><th scope="col">Evidence</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Coordination and multi-agent reasoning</th><td>Explored multi-agent planning, task allocation and model routing; compared coordinated workflows against single-model baselines.</td><td>M.Sc. thesis research (ongoing; not yet public).</td></tr>
+          <tr><th scope="row">Empirical evaluation and uncertainty</th><td>Developed routing predictors using 3,658 questions; evaluated frozen policies on 4,500 held-out questions, examining cost, accuracy and category-level failure risks.</td><td>M.Sc. thesis (ongoing); <a href="https://github.com/hmzckd/footnote/blob/main/docs/eval.md">public evaluation example ↗</a></td></tr>
+          <tr><th scope="row">Traceable agent proposals and grounded reasoning</th><td>Implemented evidence-grounded answers, citation verification and abstention in a retrieval-based QA system.</td><td><a href="https://github.com/hmzckd/footnote">Footnote ↗</a></td></tr>
+          <tr><th scope="row">Resource-aware decision-making</th><td>Developed model fallback, cost measurement and latency benchmarking to investigate efficiency and reliability trade-offs.</td><td><a href="https://github.com/hmzckd/switchyard">Switchyard ↗</a></td></tr>
+          <tr><th scope="row">Human preferences and interdisciplinary collaboration</th><td>Contributed to interdisciplinary NLP research and teach university laboratories; interested in preference elicitation and human–AI coordination.</td><td><a href="https://doi.org/10.1007/978-3-031-88999-8_5">Springer chapter ↗</a></td></tr>
+          <tr><th scope="row">Urban and built-environment data</th><td>Applied regression and clustering to traffic data; no direct building energy, HVAC or occupant-comfort modeling experience.</td><td><a href="https://doi.org/10.1109/ASYU62119.2024.10757054">IEEE traffic study ↗</a></td></tr>
+          <tr><th scope="row">Reinforcement learning, knowledge graphs and digital twins</th><td>No confirmed practical experience with these methods in building research; motivated to develop them during the PhD.</td><td class="muted">Area for development.</td></tr>
+          <tr><th scope="row">Research software and integration</th><td>Implemented and compared two architectures using shared contract tests and reproducible load-testing and failure scenarios.</td><td><a href="https://github.com/hmzckd/twincourse">TwinCourse ↗</a></td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+    <section id="work" aria-labelledby="work-title">
+      <div class="section-head"><h2 id="work-title">Selected work and code</h2><p class="subheading">Publications and publicly accessible research software</p></div>
+      <div class="table-wrap" role="region" aria-label="Selected work and code table" tabindex="0">
+      <table class="work">
+        <thead><tr><th scope="col">Project or publication</th><th scope="col">Individual contribution</th><th scope="col">Link to work or code</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Aspect-Based Sentiment Annotation and Analysis System <span class="kind">Springer book chapter · 2025</span></th><td>Co-authored the chapter; contributed to NLP tooling, aspect-level annotation and analysis.</td><td><a href="https://doi.org/10.1007/978-3-031-88999-8_5">DOI ↗</a></td></tr>
+          <tr><th scope="row">Analyzing Traffic Patterns in Izmir: A Study on Busy Hours and Congestion <span class="kind">IEEE ASYU · 2024</span></th><td>Co-authored the paper; contributed to analysis of traffic patterns using open urban data, regression and clustering.</td><td><a href="https://doi.org/10.1109/ASYU62119.2024.10757054">DOI ↗</a></td></tr>
+          <tr><th scope="row">Footnote <span class="kind">Research software · Retrieval-augmented QA</span></th><td>Built the QA pipeline and evaluation suite: 46 questions over 50 documents, measuring retrieval, refusal, correctness and faithfulness.</td><td><a href="https://github.com/hmzckd/footnote">Code ↗</a><br><a href="https://github.com/hmzckd/footnote/blob/main/docs/eval.md">Evaluation ↗</a></td></tr>
+          <tr><th scope="row">Switchyard <span class="kind">Research software · LLM inference infrastructure</span></th><td>Designed and implemented the routing gateway and benchmarked inference performance, latency, and cost across backends.</td><td><a href="https://github.com/hmzckd/switchyard">Code ↗</a><br><a href="https://github.com/hmzckd/switchyard/blob/main/docs/load-test.md">Load test ↗</a></td></tr>
+          <tr><th scope="row">TwinCourse <span class="kind">Research software · Comparative architecture</span></th><td>Compared modular monolith and microservice implementations under 41 shared contract tests, load benchmarks and failure-recovery scenarios.</td><td><a href="https://github.com/hmzckd/twincourse">Code ↗</a><br><a href="https://github.com/hmzckd/twincourse/blob/main/docs/COMPARISON.md">Results ↗</a></td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">The master's thesis is in progress. Its unpublished manuscript and research code are not included in this public portfolio.</p>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><span>Hamza Çekirdek · Research Portfolio</span><a href="#profile">Back to top ↑</a></div></footer>
+</body>
+</html>
